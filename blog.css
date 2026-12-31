@@ -1,0 +1,128 @@
+.rainbow{
+    background: linear-gradient(90deg,red, orange, gold, rgb(139, 251, 139),  blue, violet, red);
+    background-size: 600% 100%;
+    background-clip: text;
+    color: transparent;
+    animation: rainbow-shift 3s linear infinite alternate;
+
+}
+@keyframes rainbow-shift{
+     0% {
+    background-position: 0% 50%;
+}
+    100%{
+    background-position: 100% 50%;
+    }
+}
+body {
+    font-family: "Rubik", sans-serif;
+}
+.centered{
+    text-align:center;
+}
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+.links{
+    display:flex;
+    justify-content:center;
+    gap:24px;
+    align-items:center;
+    font-size:1.25rem;
+    font-weight:700;
+}
+.links a{
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.3s ease;
+
+}
+.links a:hover{
+    color:  blue;
+    transform:scale(1.05)
+}
+.bold{
+    font-weight:600;
+    color:black;
+
+}
+p{
+    max-width:63ch;
+    margin-inline:auto;
+    padding-inline:12px;
+    
+}
+
+.right{
+    margin-left:35%;
+   
+}
+.big{
+    font-size:xx-large;
+}
+
+.dazzle:hover{
+    color: rgb(60, 179, 96);
+}
+.dazzle{
+    animation:dazzle 3s ease-in-out infinite alternate;
+    display:inline-block;
+    color:black;
+    font-size:1.05em;
+    transition: color 0.3s ease
+}
+
+@keyframes dazzle {
+    0% {
+        transform:scale(0.9);
+    }
+  
+    100%{
+        transform:scale(1.0)
+    }
+    }
+    
+.hidden{
+    display:none;
+    margin:0;
+}
+.clickity{
+    user-select: none;
+    -webkit-user-select:none;
+    cursor:pointer;
+}
+.clickity.click{
+    color: rgb(60, 179, 96);
+}
+.cookiebox{
+    position:relative;
+    margin-left:29%;
+    width: 40%;
+    height:15vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    
+  
+   
+}
+.cookie{
+    position: absolute;
+    width: 90px;
+    height:auto;
+   
+    
+}
+.padded{
+ margin-top:9vh;
+}
+.white{
+    color:white;
+    font-size:xx-large;
+    justify-content:center;
+    align-items:center;
+    position:relative; z-index:10;
+    transform:translateY(2vh);
+}
