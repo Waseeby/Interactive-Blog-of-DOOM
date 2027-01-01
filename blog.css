@@ -161,7 +161,8 @@ p{
     height:auto;
 }
 .fancy{
-    font-color:white;
-    fony-size:16px;
-    
+    color:rgb(0, 0, 0);
+    font-size:24px;
+    font-weight:bold;
+
 }
