@@ -92,8 +92,21 @@ p{
     -webkit-user-select:none;
     cursor:pointer;
 }
-.clickity.click{
+.clickity:click{
     color: rgb(60, 179, 96);
+
+    @keyframes clickity:click{
+        0% {
+            transform scale(1)
+        }
+         50% {
+            transform scale(1.2)
+        }
+         100% {
+            transform scale(1.0)
+        }
+    }
+
 }
 .cookiebox{
     position:relative;
