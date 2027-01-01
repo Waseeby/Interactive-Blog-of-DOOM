@@ -152,11 +152,16 @@ p{
     border-radius:9px;
     display:flex;
     justify-content:column;
-    flex-direction:column;
+    flex-direction:column-reverse;
     align-items:center;
     padding:5px;
 }
 .small{
-    width:160px;
+    width:100px;
     height:auto;
+}
+.fancy{
+    font-color:white;
+    fony-size:16px;
+    
 }
