@@ -91,8 +91,9 @@ p{
     user-select: none;
     -webkit-user-select:none;
     cursor:pointer;
+    transition: transform 140ms ease;
 }
-.clickity:click{
+.clickity:active{
     color: rgb(60, 179, 96);
 
     @keyframes clickity:click{
