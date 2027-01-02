@@ -65,7 +65,7 @@ p{
 .dazzle:hover{
     color: rgb(60, 179, 96);   
 }
-.clickity.dazzle:hover{
+.dazzle{
     animation:dazzle 3s ease-in-out infinite alternate;
     display:inline-block;
     color:black;
