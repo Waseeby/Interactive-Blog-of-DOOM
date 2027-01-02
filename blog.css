@@ -168,6 +168,3 @@ p{
     transition:transform 0.9s ease;
     cursor:pointer;
 }
- .cookierotated {
-    transform:rotate(360deg);
- }

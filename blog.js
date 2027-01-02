@@ -1,7 +1,7 @@
 const cookie = document.querySelector(".clickity");
 const image = document.querySelector(".hidden");
 const box=document.querySelector(".cookiebox");
-const spin = document.querySelector(".spin");
+const cog= document.querySelector(".spin");
 
 
 cookie.addEventListener("click",function(){
