@@ -51,7 +51,7 @@ p{
     max-width:63ch;
     margin-inline:auto;
     padding-inline:12px;
-    
+    font-size:larger
 }
 
 .right{
@@ -165,4 +165,7 @@ p{
     font-size:24px;
     font-weight:bold;
 
+}
+.gap{
+    height:0vh;
 }
