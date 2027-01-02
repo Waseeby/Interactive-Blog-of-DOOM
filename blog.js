@@ -1,7 +1,7 @@
 const cookie = document.querySelector(".clickity");
 const image = document.querySelector(".hidden");
 const box=document.querySelector(".cookiebox");
-const cog = document.querySelctorAll("cog");
+const cog = document.getElementById("cog");
 let angle = 0;
 
 
@@ -25,6 +25,9 @@ cookie.addEventListener("click",function(){
     
     
     box.appendChild(clone);
+});
+cog.addEventListener("click",function(){
+    cookie.classList.toggle("rotated");
 });
 
 cog.addEventListener("click",() => {
