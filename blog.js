@@ -1,7 +1,8 @@
 const cookie = document.querySelector(".clickity");
 const image = document.querySelector(".hidden");
 const box=document.querySelector(".cookiebox");
-const cog= document.querySelector(".spin");
+
+
 
 
 cookie.addEventListener("click",function(){
@@ -26,4 +27,10 @@ cookie.addEventListener("click",function(){
 });
 spin.addEventListener("click",function(){
     cookie.classList.toggle("rotated");
+});
+const cog = document.document.getElementById("cog");
+let angle = 0;
+cog.addEventListener("click",() => {
+    angle+=360;
+    cog.style.transform = 'rotate(${angle}deg)';
 });
