@@ -1,7 +1,7 @@
 const cookie = document.querySelector(".clickity");
 const image = document.querySelector(".hidden");
 const box=document.querySelector(".cookiebox");
-const cog = document.getElementById("cog");
+const cog = document.querySelctorAll("cog");
 let angle = 0;
 
 

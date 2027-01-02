@@ -164,7 +164,7 @@ p{
 
     transform:scale(1.05)
 }
-#cog{
+.cog{
     transition:transform 0.9s ease;
     cursor:pointer;
 }
