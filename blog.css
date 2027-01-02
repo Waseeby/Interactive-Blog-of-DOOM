@@ -71,7 +71,7 @@ p{
     transition: color 0.3s ease
 }
 
-.dazzle:hover{
+.clickity.dazzle:hover{
     color: rgb(60, 179, 96);   
 }
 
@@ -94,7 +94,7 @@ p{
     user-select: none;
     -webkit-user-select:none;
     cursor:pointer;
-    transition: transform 140ms ease;
+    
 }
 
 
@@ -144,6 +144,8 @@ p{
     flex-direction:column-reverse;
     align-items:center;
     padding:5px;
+    transition:transform 0.3s ease;
+    
 }
 .small{
     width:100px;
@@ -157,4 +159,8 @@ p{
 }
 .gap{
     height:0vh;
+}
+.box:hover{
+
+    transform:scale(1.05)
 }
