@@ -64,6 +64,7 @@ p{
 
 .dazzle:hover{
     color: rgb(60, 179, 96);
+    animation: ease 0.3s
 }
 .dazzle{
     animation:dazzle 3s ease-in-out infinite alternate;
