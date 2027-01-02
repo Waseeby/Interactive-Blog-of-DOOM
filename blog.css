@@ -70,7 +70,7 @@ p{
 .dazzle{
     animation:dazzle 3s ease-in-out infinite alternate;
     display:inline-block;
-    color:black;
+    
     font-size:1.05em;
     transition: color 0.3s ease;
 }
