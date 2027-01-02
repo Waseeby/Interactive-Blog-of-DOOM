@@ -1,6 +1,7 @@
 const cookie = document.querySelector(".clickity");
 const image = document.querySelector(".hidden");
 const box=document.querySelector(".cookiebox");
+const spin = document.querySelector(".spin");
 
 
 cookie.addEventListener("click",function(){
@@ -22,4 +23,7 @@ cookie.addEventListener("click",function(){
     
     
     box.appendChild(clone);
+});
+spin.addEventListener("click",function(){
+    cookie.classList.toggle("rotated");
 });
