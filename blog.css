@@ -63,8 +63,7 @@ p{
 }
 
 .dazzle:hover{
-    color: rgb(60, 179, 96);
-    animation: ease 0.3s
+    color: rgb(60, 179, 96);   
 }
 .dazzle{
     animation:dazzle 3s ease-in-out infinite alternate;
@@ -94,22 +93,8 @@ p{
     cursor:pointer;
     transition: transform 140ms ease;
 }
-.clickity:active{
-    color: rgb(60, 179, 96);
 
-    @keyframes clickity:click{
-        0% {
-            transform scale(1)
-        }
-         50% {
-            transform scale(1.2)
-        }
-         100% {
-            transform scale(1.0)
-        }
-    }
 
-}
 .cookiebox{
     position:relative;
     margin-left:29%;
